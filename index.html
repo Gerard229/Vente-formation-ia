@@ -782,9 +782,16 @@
       document.getElementById('confirm-phone').textContent = phone;
       document.getElementById('confirm-method').textContent = method;
 
-      document.getElementById('checkout-form-step').classList.add('hidden');
-      document.getElementById('checkout-success-step').classList.remove('hidden');
+      openKkiapayWidget({
+  amount: 15000,
+  position: "right",
+  callback: "",
+  data: "",
+  theme: "#0095ff",
+  sandbox: true,
+  key: "2508aa80f22611f1a085eb6f16c11f64"
+      });
     }
-  </script>
-</body>
+  </script> <script src="https://cdn.kkiapay.me/k.js"></script>
+</body> 
 </html>
