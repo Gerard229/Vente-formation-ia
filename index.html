@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guide Pratique : Créer des Vidéos avec l'IA (Édition 2026) + Bonus TikTok</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800;900&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            night: {
+              950: '#060911',
+              900: '#090D16',
+              800: '#0F172A',
+              700: '#1E293B',
+            },
+            gold: {
+              400: '#FACC15',
+              500: '#F59E0B',
+              600: '#D97706',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #090D16;
+      color: #F8FAFC;
+      overflow-x: hidden;
+    }
+    .hero-glow {
+      background: radial-gradient(circle at 50% 0%, rgba(250, 204, 21, 0.14) 0%, rgba(56, 189, 248, 0.08) 38%, rgba(9, 13, 22, 0) 70%);
+    }
+    .card-glass {
+      background: linear-gradient(145deg, rgba(15, 23, 42, 0.85), rgba(9, 13, 22, 0.95));
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.6);
+    }
+    .card-glass:hover {
+      border-color: rgba(250, 204, 21, 0.35);
+    }
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #FEF08A 0%, #FACC15 45%, #F59E0B 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .book-3d {
+      box-shadow: -18px 22px 45px rgba(0, 0, 0, 0.85), 0 0 35px rgba(250, 204, 21, 0.18);
+      transform: perspective(1000px) rotateY(-8deg) rotateX(2deg);
+      transition: transform 0.4s ease;
+    }
+    .book-3d:hover {
+      transform: perspective(1000px) rotateY(-2deg) rotateX(0deg) translateY(-4px);
+    }
+    .custom-scrollbar::-webkit-scrollbar {
+      height: 6px;
+      width: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background: #0F172A;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #334155;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold-400 selection:text-night-950">
+
+  <!-- Barre d'annonce supérieure -->
+  <div class="bg-gradient-to-r from-amber-500 via-yellow-400 to-amber-500 text-night-950 text-xs sm:text-sm font-bold py-2.5 px-4 text-center sticky top-0 z-40 shadow-lg">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-center gap-2">
+      <span class="bg-night-950 text-gold-400 px-2 py-0.5 rounded-full text-[11px] uppercase tracking-wider">Édition 2026</span>
+      <span>Pack Complet + Bonus « De 0 à 10 000 Abonnés TikTok » inclus aujourd'hui !</span>
+      <a href="#offre" class="underline decoration-2 underline-offset-2 hover:opacity-80 ml-1">Accéder maintenant →</a>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="border-b border-white/5 bg-night-900/80 backdrop-blur-md sticky top-[38px] sm:top-[40px] z-30">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-gold-400 to-amber-600 flex items-center justify-center text-night-950 font-display font-black text-lg shadow-md">
+          IA
+        </div>
+        <div class="leading-tight">
+          <span class="font-display font-extrabold text-white text-sm sm:text-base block">STUDIO VIDÉO IA</span>
+          <span class="text-[11px] text-slate-400 font-medium">Méthode & Guides 2026</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#niches" class="hover:text-gold-400 transition">Les 3 Niches</a>
+        <a href="#outils" class="hover:text-gold-400 transition">Les 4 Outils IA</a>
+        <a href="#simulateur" class="hover:text-gold-400 transition">Prompts en direct</a>
+        <a href="#rentabilite" class="hover:text-gold-400 transition">Rentabilité</a>
+        <a href="#programme" class="hover:text-gold-400 transition">Programme</a>
+        <a href="#bonus" class="hover:text-gold-400 transition">Bonus TikTok</a>
+      </nav>
+
+      <a href="#offre" class="bg-gold-400 hover:bg-amber-300 text-night-950 font-display font-extrabold text-xs sm:text-sm px-4 py-2.5 rounded-xl transition shadow-lg shadow-gold-400/20">
+        Obtenir le Pack
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="relative hero-glow pt-10 pb-16 sm:pt-16 sm:pb-24 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+      
+      <!-- Colonne Gauche : Texte de vente -->
+      <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs sm:text-sm text-gold-400 font-semibold">
+          <span>🎬</span>
+          <span>Méthode étape par étape • Débutants & Intermédiaires</span>
+        </div>
+
+        <h1 class="font-display font-black text-3xl sm:text-5xl lg:text-[52px] leading-[1.12] tracking-tight text-white">
+          Crée des <span class="gold-gradient-text">Vidéos Virales avec l'IA</span> de l'Idée au Montage Final
+        </h1>
+
+        <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+          Sans montrer ton visage, sans caméra et sans équipe de cinéma. Maîtrise le système complet en <strong>6 étapes</strong> avec <span class="text-emerald-400 font-semibold">ChatGPT</span>, <span class="text-orange-400 font-semibold">Claude</span>, <span class="text-sky-400 font-semibold">Google Flow</span> et <span class="text-white font-semibold">CapCut</span> pour percer sur TikTok, YouTube Shorts et Facebook Reels.
+        </p>
+
+        <!-- Badges des 3 niches -->
+        <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 pt-1">
+          <span class="px-3 py-1.5 rounded-xl bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs sm:text-sm font-semibold">
+            🥭 Fruits Story 3D
+          </span>
+          <span class="px-3 py-1.5 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs sm:text-sm font-semibold">
+            🦁 Histoires Animalières
+          </span>
+          <span class="px-3 py-1.5 rounded-xl bg-sky-500/10 border border-sky-500/30 text-sky-300 text-xs sm:text-sm font-semibold">
+            🌍 Histoires Africaines
+          </span>
+        </div>
+
+        <!-- CTA Principal -->
+        <div class="pt-3 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+          <a href="#offre" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-gradient-to-r from-gold-400 to-amber-500 hover:from-yellow-300 hover:to-amber-400 text-night-950 font-display font-black text-base sm:text-lg shadow-xl shadow-amber-500/25 transition transform hover:-translate-y-0.5 text-center">
+            Télécharger la Formation + Bonus →
+          </a>
+          <a href="#simulateur" class="w-full sm:w-auto px-6 py-4 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 text-white font-semibold text-sm sm:text-base transition text-center">
+            Tester un Prompt IA
+          </a>
+        </div>
+
+        <!-- Preuves / Points clés -->
+        <div class="grid grid-cols-3 gap-3 pt-4 border-t border-white/10 max-w-lg mx-auto lg:mx-0">
+          <div>
+            <div class="font-display font-extrabold text-xl sm:text-2xl text-white">10 Chapitres</div>
+            <div class="text-xs text-slate-400">Guide illustré + prompts</div>
+          </div>
+          <div>
+            <div class="font-display font-extrabold text-xl sm:text-2xl text-gold-400">+ 6 Tutos</div>
+            <div class="text-xs text-slate-400">Vidéos YouTube sélectionnées</div>
+          </div>
+          <div>
+            <div class="font-display font-extrabold text-xl sm:text-2xl text-emerald-400">1 Bonus</div>
+            <div class="text-xs text-slate-400">Guide 0 à 10k Abonnés</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Colonne Droite : Visuel 3D de la couverture du Guide -->
+      <div class="lg:col-span-5 flex justify-center">
+        <div class="relative w-full max-w-[340px] sm:max-w-[370px]">
+          <!-- Badge flottant Bonus -->
+          <div class="absolute -top-4 -right-3 sm:-right-6 z-20 bg-emerald-500 text-night-950 font-display font-black text-xs px-3.5 py-2 rounded-2xl shadow-xl rotate-3 border-2 border-night-900">
+            🎁 BONUS INCLUS :<br/>Guide TikTok 10K
+          </div>
+
+          <!-- Maquette visuelle faithful de la couverture -->
+          <div class="book-3d rounded-3xl overflow-hidden border-2 border-gold-400/50 bg-gradient-to-b from-[#0C2340] via-[#103766] to-[#1A2E1A] p-5 text-center relative">
+            <div class="inline-block bg-gold-400 text-night-950 font-display font-black text-xs px-4 py-1 rounded-full tracking-wider uppercase mb-3 shadow">
+              GUIDE PRATIQUE • ÉDITION 2026
+            </div>
+
+            <h2 class="font-display font-black text-white text-2xl sm:text-[26px] leading-tight tracking-tight drop-shadow">
+              CRÉER DES VIDÉOS<br/>
+              <span class="text-sm font-bold text-sky-200 tracking-widest">AVEC</span><br/>
+              <span class="text-gold-400 text-3xl sm:text-[32px]">L'INTELLIGENCE<br/>ARTIFICIELLE</span>
+            </h2>
+
+            <div class="mt-3 bg-gradient-to-r from-red-800/90 via-red-700 to-red-800/90 border border-red-400/30 rounded-xl py-1.5 px-3 text-white font-bold text-xs shadow-inner">
+              Fruits Story • Histoires Animalières<br/>Histoires Africaines
+            </div>
+
+            <!-- Illustration stylisée des 3 univers -->
+            <div class="my-5 grid grid-cols-3 gap-2 items-end bg-gradient-to-b from-sky-400/20 to-amber-500/20 rounded-2xl p-3 border border-white/15">
+              <div class="bg-amber-500/20 rounded-xl p-2 border border-amber-300/30">
+                <div class="text-4xl mb-1">🥭</div>
+                <div class="text-[10px] font-bold text-amber-200">Mangue 3D</div>
+              </div>
+              <div class="bg-yellow-500/25 rounded-xl p-2.5 border border-yellow-300/40 -translate-y-1">
+                <div class="text-5xl mb-1">🦁</div>
+                <div class="text-[10px] font-bold text-yellow-200">Savane IA</div>
+              </div>
+              <div class="bg-emerald-500/20 rounded-xl p-2 border border-emerald-300/30">
+                <div class="text-4xl mb-1">🛖</div>
+                <div class="text-[10px] font-bold text-emerald-200">Village</div>
+              </div>
+            </div>
+
+            <!-- Barre des 4 outils en bas de couverture -->
+            <div class="grid grid-cols-4 gap-1.5 bg-white/95 rounded-2xl p-2 text-night-950 shadow-lg">
+              <div class="flex flex-col items-center p-1">
+                <span class="w-7 h-7 rounded-lg bg-emerald-600 text-white flex items-center justify-center font-bold text-xs">G</span>
+                <span class="text-[10px] font-extrabold mt-1">ChatGPT</span>
+              </div>
+              <div class="flex flex-col items-center p-1">
+                <span class="w-7 h-7 rounded-lg bg-orange-500 text-white flex items-center justify-center font-bold text-xs">✳</span>
+                <span class="text-[10px] font-extrabold mt-1">Claude</span>
+              </div>
+              <div class="flex flex-col items-center p-1">
+                <span class="w-7 h-7 rounded-lg bg-blue-600 text-white flex items-center justify-center font-bold text-xs">▶</span>
+                <span class="text-[10px] font-extrabold mt-1">Flow</span>
+              </div>
+              <div class="flex flex-col items-center p-1">
+                <span class="w-7 h-7 rounded-lg bg-night-950 text-white flex items-center justify-center font-bold text-xs">✂</span>
+                <span class="text-[10px] font-extrabold mt-1">CapCut</span>
+              </div>
+            </div>
+
+            <p class="mt-3 text-xs font-semibold text-slate-200">
+              Méthode étape par étape de l'idée à la vidéo virale
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION PROBLÈME -> SOLUTION -->
+  <section class="py-14 px-4 sm:px-6 border-y border-white/5 bg-night-950/60">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-gold-400 font-bold text-xs uppercase tracking-widest">Pourquoi la plupart échouent avec l'IA</span>
+        <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-white mt-2">
+          Tu n'as pas besoin d'une équipe de cinéma, mais d'une <span class="text-gold-400">méthode verrouillée</span>
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Sans méthode -->
+        <div class="rounded-3xl p-6 sm:p-8 bg-red-950/20 border border-red-500/20">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="w-10 h-10 rounded-xl bg-red-500/20 text-red-400 flex items-center justify-center text-xl">❌</span>
+            <h3 class="font-display font-bold text-lg sm:text-xl text-red-200">Ce qui bloque les débutants</h3>
+          </div>
+          <ul class="space-y-3 text-sm sm:text-base text-slate-300">
+            <li class="flex items-start gap-2.5"><span class="text-red-400 mt-0.5">•</span> Les personnages changent de visage ou de vêtements d'une scène à l'autre.</li>
+            <li class="flex items-start gap-2.5"><span class="text-red-400 mt-0.5">•</span> Les crédits IA sont gaspillés sur des prompts flous ou trop complexes.</li>
+            <li class="flex items-start gap-2.5"><span class="text-red-400 mt-0.5">•</span> Les histoires manquent d'émotion, de suspense et d'accroche dans les 2 premières secondes.</li>
+            <li class="flex items-start gap-2.5"><span class="text-red-400 mt-0.5">•</span> Aucune stratégie claire pour transformer les vues en abonnés fidèles.</li>
+          </ul>
+        </div>
+
+        <!-- Avec le Guide 2026 -->
+        <div class="rounded-3xl p-6 sm:p-8 bg-emerald-950/20 border border-emerald-500/30">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xl">✅</span>
+            <h3 class="font-display font-bold text-lg sm:text-xl text-emerald-200">Ce que tu vas maîtriser dès aujourd'hui</h3>
+          </div>
+          <ul class="space-y-3 text-sm sm:text-base text-slate-200">
+            <li class="flex items-start gap-2.5"><span class="text-emerald-400 mt-0.5">✓</span> <strong>La Bible des Personnages :</strong> verrouiller l'apparence, les couleurs et le décor sur chaque plan.</li>
+            <li class="flex items-start gap-2.5"><span class="text-emerald-400 mt-0.5">✓</span> <strong>Le découpage scène par scène (≤ 8s) :</strong> des prompts prêts à copier pour Google Flow avec dialogues en français.</li>
+            <li class="flex items-start gap-2.5"><span class="text-emerald-400 mt-0.5">✓</span> <strong>3 Niches ultra-performantes :</strong> scripts complets plan par plan inclus dans le guide.</li>
+            <li class="flex items-start gap-2.5"><span class="text-emerald-400 mt-0.5">✓</span> <strong>Plan 7 jours + Plan TikTok 30 jours :</strong> publier régulièrement et monétiser intelligemment.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION PREUVE DE RENTABILITÉ & PROGRAMME DE RÉCOMPENSES -->
+  <section id="rentabilite" class="py-16 sm:py-24 px-4 sm:px-6 bg-night-950/80 border-y border-white/5">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-gold-400 font-bold text-xs uppercase tracking-widest">Preuve de Rentabilité &amp; Monétisation</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white mt-2">
+          Résultats Réels sur le <span class="text-gold-400">Programme de Récompenses</span>
+        </h2>
+        <p class="text-slate-400 mt-3 text-sm sm:text-base">
+          Découvre l'évolution concrète d'un tableau de bord créateur grâce aux vidéos narratives originales de plus d'une minute, ainsi que les conditions réelles d'éligibilité.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+        <!-- Colonne Gauche : Capture d'écran IMG_4545.png dans un cadre smartphone réaliste -->
+        <div class="lg:col-span-5 flex flex-col items-center">
+          <div class="w-full max-w-[330px] rounded-[42px] p-3 bg-gradient-to-b from-slate-700 via-slate-800 to-slate-900 border-2 border-gold-400/40 shadow-[0_25px_60px_-15px_rgba(250,204,21,0.22)]">
+            <!-- Encoche smartphone -->
+            <div class="w-24 h-4 bg-night-950 rounded-full mx-auto mb-2.5 flex items-center justify-center">
+              <div class="w-10 h-1 bg-slate-800 rounded-full"></div>
+            </div>
+            <!-- Écran avec la capture réelle IMG_4545.png -->
+            <div class="rounded-[30px] overflow-hidden bg-white border border-black/20">
+              <img
+                src="IMG_4545.png"
+                alt="Capture d'écran du tableau de bord Programme de Récompenses : $1,456.16 estimés en novembre 2026"
+                onerror="this.onerror=null;this.src='https://placehold.co/450x920/FFFFFF/090D16?text=Recompenses+Estimees+%241%2C456.16+%28Nov+2026%29';"
+                class="w-full h-auto block"
+              />
+            </div>
+          </div>
+
+          <p class="text-[11px] text-slate-400 text-center max-w-xs mt-4 leading-relaxed">
+            *Exemple issu d'un compte éligible au Programme de Récompenses. Les résultats individuels dépendent de la niche, de la rétention, de l'originalité et des règles de la plateforme ; aucun gain n'est garanti.
+          </p>
+        </div>
+
+        <!-- Colonne Droite : Analyse des chiffres clés + Règles d'éligibilité & Alternatives -->
+        <div class="lg:col-span-7 space-y-5">
+          <!-- Carte des points clés extraits du tableau de bord -->
+          <div class="card-glass rounded-3xl p-6 border border-gold-400/30">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <h3 class="font-display font-extrabold text-xl text-white">
+                Ce que montre ce tableau de bord (Nov. 2026)
+              </h3>
+              <span class="text-xs font-extrabold bg-gold-400/15 text-gold-400 px-3 py-1 rounded-full border border-gold-400/30">
+                Formats &gt; 1 minute
+              </span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-4">
+              <div class="bg-night-900/90 rounded-2xl p-3.5 border border-white/10">
+                <div class="text-[11px] text-slate-400 font-semibold">1er – 27 nov. 2026</div>
+                <div class="font-display font-black text-2xl text-gold-400 mt-0.5">$1,456.16</div>
+                <div class="text-[11px] text-emerald-400 font-semibold mt-0.5">Récompenses estimées</div>
+              </div>
+              <div class="bg-night-900/90 rounded-2xl p-3.5 border border-white/10">
+                <div class="text-[11px] text-slate-400 font-semibold">Pic du 27 nov.</div>
+                <div class="font-display font-black text-2xl text-sky-400 mt-0.5">+$130.03</div>
+                <div class="text-[11px] text-slate-300 mt-0.5">En une seule journée</div>
+              </div>
+              <div class="bg-night-900/90 rounded-2xl p-3.5 border border-white/10">
+                <div class="text-[11px] text-slate-400 font-semibold">Progression</div>
+                <div class="font-display font-black text-2xl text-emerald-400 mt-0.5">×32</div>
+                <div class="text-[11px] text-slate-300 mt-0.5">De $44.88 (oct.) à $1,456+</div>
+              </div>
+            </div>
+
+            <p class="text-sm text-slate-300 leading-relaxed">
+              On observe que la majorité des revenus provient de la <strong class="text-sky-300">récompense supplémentaire ($1,389.09)</strong> en plus de la récompense standard ($67.07) : c'est précisément l'avantage des histoires captivantes (Fruits Story, Animalières, Africaines) conçues pour maintenir le spectateur jusqu'à la révélation finale.
+            </p>
+          </div>
+
+          <!-- Règles d'éligibilité & transparence -->
+          <div class="card-glass rounded-3xl p-6 border border-white/10">
+            <h3 class="font-display font-extrabold text-lg text-white mb-2">
+              Conditions du Programme de Récompenses &amp; Transparence
+            </h3>
+            <p class="text-sm text-slate-300 leading-relaxed mb-3">
+              Selon les critères publiés par TikTok, l'accès au Programme de Récompenses requiert notamment l'âge minimum légal, un compte personnel en règle, <strong>au moins 10 000 abonnés</strong>, <strong>100 000 vues vidéo sur les 30 derniers jours</strong>, des vidéos originales de <strong>plus d'une minute</strong> et la résidence dans un pays éligible.
+            </p>
+            <div class="bg-sky-500/10 border border-sky-400/25 rounded-2xl p-3.5 text-xs sm:text-sm text-sky-200 leading-relaxed">
+              <strong>Point important (Bénin &amp; Afrique) :</strong> Comme précisé dans notre guide (décembre 2026), le Bénin ne figure pas dans la liste des pays annoncés pour ce programme. Vérifie toujours l'onglet <em>TikTok Studio → Monétisation</em> sans utiliser de fausses informations ni changer artificiellement de pays.
+            </div>
+          </div>
+
+          <!-- Alternatives de monétisation -->
+          <div class="card-glass rounded-3xl p-6 border border-emerald-500/25">
+            <h3 class="font-display font-extrabold text-lg text-emerald-300 mb-3">
+              5 façons de monétiser ton audience dès tes premiers milliers de vues
+            </h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs sm:text-sm text-slate-200">
+              <div class="flex items-start gap-2">
+                <span class="text-emerald-400 font-bold">✓</span>
+                <span><strong>Partenariats marques :</strong> vidéos sponsorisées ciblées.</span>
+              </div>
+              <div class="flex items-start gap-2">
+                <span class="text-emerald-400 font-bold">✓</span>
+                <span><strong>Vidéos UGC :</strong> création de contenu IA pour des entreprises.</span>
+              </div>
+              <div class="flex items-start gap-2">
+                <span class="text-emerald-400 font-bold">✓</span>
+                <span><strong>Affiliation :</strong> recommandation avec liens traçables.</span>
+              </div>
+              <div class="flex items-start gap-2">
+                <span class="text-emerald-400 font-bold">✓</span>
+                <span><strong>Produits &amp; services :</strong> ebooks, formations, coaching.</span>
+              </div>
+              <div class="flex items-start gap-2 sm:col-span-2">
+                <span class="text-emerald-400 font-bold">✓</span>
+                <span><strong>LIVE et cadeaux :</strong> selon les conditions d'âge et d'accès affichées dans ton application.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION TARIFICATION & OFFRE IRRÉSISTIBLE -->
+  <section id="offre" class="py-16 sm:py-24 px-4 sm:px-6">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-10">
+        <span class="text-gold-400 font-bold text-xs uppercase tracking-widest">Accès Immédiat • Téléchargement Numérique</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white mt-2">
+          Démarre ton Studio Vidéo IA <span class="text-gold-400">Dès Maintenant</span>
+        </h2>
+
+        <!-- Sélecteur de devise -->
+        <div class="inline-flex items-center bg-white/5 border border-white/10 rounded-xl p-1 mt-5">
+          <button onclick="setCurrency('FCFA')" id="btn-fcfa" class="px-4 py-1.5 rounded-lg text-xs font-bold bg-gold-400 text-night-950 transition">
+            FCFA (Afrique de l'Ouest)
+          </button>
+          <button onclick="setCurrency('EUR')" id="btn-eur" class="px-4 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition">
+            Euro (€)
+          </button>
+        </div>
+      </div>
+
+      <div class="card-glass rounded-3xl p-6 sm:p-10 border-2 border-gold-400/50 relative shadow-2xl">
+        <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-gradient-to-r from-gold-400 to-amber-500 text-night-950 font-display font-black text-xs px-5 py-1.5 rounded-full uppercase tracking-wider shadow-lg whitespace-nowrap">
+          🔥 Offre Pack Complet -50%
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center pt-2">
+          <!-- Récapitulatif du pack -->
+          <div class="lg:col-span-7 space-y-4">
+            <h3 class="font-display font-black text-2xl text-white">
+              Pack Complet : Créateur Vidéo IA + Croissance TikTok 2026
+            </h3>
+            <ul class="space-y-3 text-sm sm:text-base text-slate-200">
+              <li class="flex items-start gap-3">
+                <span class="w-5 h-5 rounded-full bg-gold-400/20 text-gold-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
+                <span><strong>Guide Pratique Illustré (PDF HD) :</strong> Créer des Vidéos avec l'IA (10 chapitres complets).</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-5 h-5 rounded-full bg-gold-400/20 text-gold-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
+                <span><strong>Modèles de Prompts prêts à copier :</strong> Scénarios, Fiches personnages, Images & Google Flow.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-5 h-5 rounded-full bg-gold-400/20 text-gold-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
+                <span><strong>Bibliothèque de 6 Tutoriels Vidéo YouTube :</strong> Prise en main guidée de ChatGPT, Claude, Flow & CapCut.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-5 h-5 rounded-full bg-emerald-400/20 text-emerald-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">🎁</span>
+                <span><strong>BONUS : Ebook « De 0 à 10 000 Abonnés sur TikTok »</strong> (Plan 30 jours + Guide Monétisation).</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-5 h-5 rounded-full bg-gold-400/20 text-gold-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
+                <span><strong>Accès à vie & Mises à jour 2026</strong> sur téléphone, tablette ou ordinateur.</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Bloc Prix & Bouton -->
+          <div class="lg:col-span-5 bg-night-950/90 rounded-2xl p-6 border border-white/10 text-center space-y-4">
+            <div class="text-xs text-slate-400 uppercase font-bold tracking-wider">Paiement unique • Sans abonnement</div>
+            <div>
+              <span id="old-price" class="text-slate-500 line-through text-lg font-bold">30 000 FCFA</span>
+              <div id="current-price" class="font-display font-black text-4xl sm:text-5xl text-gold-400 mt-1">
+                15 000 FCFA
+              </div>
+            </div>
+
+            <button onclick="openCheckout()" class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-gold-400 to-amber-500 hover:from-yellow-300 hover:to-amber-400 text-night-950 font-display font-black text-base sm:text-lg shadow-xl shadow-amber-500/25 transition transform hover:-translate-y-0.5 cursor-pointer">
+              Acheter (15 000 FCFA) →
+            </button>
+
+            <div class="pt-2 space-y-2">
+              <div class="text-[11px] text-slate-400 font-medium">Moyens de paiement acceptés :</div>
+              <div class="flex flex-wrap justify-center gap-1.5 text-[11px] font-bold">
+                <span class="px-2.5 py-1 rounded-lg bg-yellow-500/15 text-yellow-300 border border-yellow-500/30">MTN MoMo</span>
+                <span class="px-2.5 py-1 rounded-lg bg-blue-500/15 text-blue-300 border border-blue-500/30">Moov Money</span>
+                <span class="px-2.5 py-1 rounded-lg bg-sky-500/15 text-sky-300 border border-sky-500/30">Wave</span>
+                <span class="px-2.5 py-1 rounded-lg bg-orange-500/15 text-orange-300 border border-orange-500/30">Orange Money</span>
+                <span class="px-2.5 py-1 rounded-lg bg-white/10 text-slate-200 border border-white/15">Carte Visa/MC</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ ACCORDÉON -->
+  <section class="py-16 px-4 sm:px-6 bg-night-950/70 border-t border-white/5">
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-10">
+        <span class="text-gold-400 font-bold text-xs uppercase tracking-widest">Questions Fréquentes</span>
+        <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-white mt-2">
+          Tout ce que tu dois savoir avant de te lancer
+        </h2>
+      </div>
+
+      <div class="space-y-3" id="faq-container">
+        <div class="card-glass rounded-2xl overflow-hidden">
+          <button onclick="toggleFaq(0)" class="w-full p-5 text-left flex items-center justify-between gap-4 font-bold text-white text-sm sm:text-base">
+            <span>Puis-je appliquer cette méthode uniquement avec mon téléphone ?</span>
+            <span class="faq-icon text-gold-400 text-xl font-bold">+</span>
+          </button>
+          <div class="faq-content hidden px-5 pb-5 text-sm text-slate-300 leading-relaxed border-t border-white/5 pt-3">
+            Oui ! ChatGPT, Claude, Google Flow (via navigateur) et CapCut mobile sont tous accessibles depuis un smartphone Android ou iPhone. Le guide inclut même un tutoriel dédié aux sous-titres automatiques CapCut sur mobile.
+          </div>
+        </div>
+
+        <div class="card-glass rounded-2xl overflow-hidden">
+          <button onclick="toggleFaq(1)" class="w-full p-5 text-left flex items-center justify-between gap-4 font-bold text-white text-sm sm:text-base">
+            <span>Faut-il payer des abonnements coûteux aux outils IA ?</span>
+            <span class="faq-icon text-gold-400 text-xl font-bold">+</span>
+          </button>
+          <div class="faq-content hidden px-5 pb-5 text-sm text-slate-300 leading-relaxed border-t border-white/5 pt-3">
+            Non pour démarrer. ChatGPT, Claude, Google Flow (selon les crédits offerts) et CapCut disposent d'accès gratuits permettant de tester et produire tes premières vidéos. Le guide t'apprend justement à économiser tes crédits en verrouillant tes personnages avant de générer.
+          </div>
+        </div>
+
+        <div class="card-glass rounded-2xl overflow-hidden">
+          <button onclick="toggleFaq(2)" class="w-full p-5 text-left flex items-center justify-between gap-4 font-bold text-white text-sm sm:text-base">
+            <span>Comment fonctionne la monétisation TikTok au Bénin et en Afrique ?</span>
+            <span class="faq-icon text-gold-400 text-xl font-bold">+</span>
+          </button>
+          <div class="faq-content hidden px-5 pb-5 text-sm text-slate-300 leading-relaxed border-t border-white/5 pt-3">
+            Nous jouons la transparence totale : dans le bonus « De 0 à 10 000 Abonnés », un chapitre entier explique comment vérifier les programmes officiels dans TikTok Studio sans risquer ton compte avec de fausses informations, et détaille 4 sources de revenus concrètes accessibles immédiatement (partenariats marques, vidéos UGC, affiliation et vente de produits numériques).
+          </div>
+        </div>
+
+        <div class="card-glass rounded-2xl overflow-hidden">
+          <button onclick="toggleFaq(3)" class="w-full p-5 text-left flex items-center justify-between gap-4 font-bold text-white text-sm sm:text-base">
+            <span>Comment vais-je recevoir la formation après le paiement ?</span>
+            <span class="faq-icon text-gold-400 text-xl font-bold">+</span>
+          </button>
+          <div class="faq-content hidden px-5 pb-5 text-sm text-slate-300 leading-relaxed border-t border-white/5 pt-3">
+            Dès validation de ton paiement (Mobile Money ou Carte), tu accèdes instantanément au téléchargement direct de tes deux ebooks PDF illustrés ainsi qu'à la bibliothèque des liens tutoriels YouTube, avec envoi de secours sur ton WhatsApp et ton email.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-10 px-4 sm:px-6 border-t border-white/10 bg-night-950 text-center text-xs text-slate-400">
+    <div class="max-w-5xl mx-auto space-y-3">
+      <div class="font-display font-extrabold text-white text-sm">STUDIO VIDÉO IA • ÉDITION 2026</div>
+      <p class="max-w-xl mx-auto">
+        Guide pédagogique indépendant. Les fonctionnalités et quotas des outils tiers (ChatGPT, Claude, Google Flow, CapCut) évoluent selon leurs éditeurs respectifs.
+      </p>
+      <p class="text-slate-500">© 2026 Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <!-- MODAL DE COMMANDE INTERACTIF -->
+  <div id="checkout-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+    <div class="bg-night-800 border border-white/15 rounded-3xl max-w-md w-full p-6 sm:p-7 relative shadow-2xl max-h-[92vh] overflow-y-auto custom-scrollbar">
+      <button onclick="closeCheckout()" aria-label="Fermer" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center font-bold">
+        ✕
+      </button>
+
+      <!-- État 1 : Formulaire de paiement -->
+      <div id="checkout-form-step">
+        <div class="inline-block bg-gold-400/15 text-gold-400 text-xs font-extrabold px-3 py-1 rounded-full mb-2">
+          COMMANDE SÉCURISÉE
+        </div>
+        <h3 class="font-display font-black text-xl text-white">Finaliser ton accès immédiat</h3>
+        <p class="text-xs text-slate-400 mt-1">Pack Vidéos IA 2026 + Bonus TikTok 0 à 10 000 Abonnés</p>
+
+        <div class="mt-4 p-3.5 rounded-2xl bg-night-900 border border-white/10 flex items-center justify-between">
+          <span class="text-xs text-slate-300 font-medium">Total à régler :</span>
+          <span id="modal-price" class="font-display font-black text-xl text-gold-400">15 000 FCFA</span>
+        </div>
+
+        <form onsubmit="processOrder(event)" class="mt-5 space-y-4">
+          <div>
+            <label class="block text-xs font-bold text-slate-300 mb-1.5">Ton prénom & nom</label>
+            <input type="text" id="buyer-name" required placeholder="Ex: Koffi Mensah" class="w-full px-4 py-3 rounded-xl bg-night-900 border border-white/10 text-white text-sm focus:outline-none focus:border-gold-400" />
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-slate-300 mb-1.5">Numéro WhatsApp (pour recevoir le pack)</label>
+            <input type="tel" id="buyer-phone" required placeholder="Ex: +229 01 97 00 00 00" class="w-full px-4 py-3 rounded-xl bg-night-900 border border-white/10 text-white text-sm focus:outline-none focus:border-gold-400" />
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-slate-300 mb-1.5">Moyen de paiement</label>
+            <div class="grid grid-cols-2 gap-2">
+              <label class="cursor-pointer">
+                <input type="radio" name="payment" value="MTN MoMo" checked class="peer sr-only" />
+                <div class="p-2.5 rounded-xl border border-white/10 bg-night-900 peer-checked:border-gold-400 peer-checked:bg-gold-400/10 text-xs font-bold text-center text-white">
+                  🟡 MTN MoMo
+                </div>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="payment" value="Moov Money" class="peer sr-only" />
+                <div class="p-2.5 rounded-xl border border-white/10 bg-night-900 peer-checked:border-gold-400 peer-checked:bg-gold-400/10 text-xs font-bold text-center text-white">
+                  🔵 Moov Money
+                </div>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="payment" value="Wave / Orange" class="peer sr-only" />
+                <div class="p-2.5 rounded-xl border border-white/10 bg-night-900 peer-checked:border-gold-400 peer-checked:bg-gold-400/10 text-xs font-bold text-center text-white">
+                  🌊 Wave / Orange
+                </div>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="payment" value="Carte Bancaire" class="peer sr-only" />
+                <div class="p-2.5 rounded-xl border border-white/10 bg-night-900 peer-checked:border-gold-400 peer-checked:bg-gold-400/10 text-xs font-bold text-center text-white">
+                  💳 Carte Visa/MC
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <button type="submit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-gold-400 to-amber-500 text-night-950 font-display font-black text-sm sm:text-base shadow-lg hover:opacity-95 transition cursor-pointer">
+            Confirmer & Payer <span id="modal-btn-price">15 000 FCFA</span> →
+          </button>
+        </form>
+      </div>
+
+      <!-- État 2 : Confirmation simulée -->
+      <div id="checkout-success-step" class="hidden text-center py-4 space-y-4">
+        <div class="w-16 h-16 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-3xl mx-auto">
+          ✓
+        </div>
+        <h3 class="font-display font-black text-2xl text-white">Félicitations <span id="confirm-name"></span> !</h3>
+        <p class="text-sm text-slate-300 leading-relaxed">
+          Ta demande de commande de <strong id="confirm-amount" class="text-white">15 000 FCFA</strong> via <strong id="confirm-method" class="text-gold-400"></strong> est enregistrée. Ton pack complet a été préparé pour envoi sur le <strong id="confirm-phone" class="text-white"></strong>.
+        </p>
+        <div class="bg-night-900 rounded-2xl p-4 border border-white/10 text-left space-y-2 text-xs text-slate-300">
+          <div class="font-bold text-emerald-400">Fichiers inclus dans ton espace :</div>
+          <div>📘 1. Guide Pratique : Créer des Vidéos avec l'IA (Édition 2026).pdf</div>
+          <div>📗 2. Bonus : De 0 à 10 000 Abonnés sur TikTok (Édition 2026).pdf</div>
+          <div>🎬 3. Accès aux 6 Tutoriels Vidéo YouTube classés</div>
+        </div>
+        <button onclick="closeCheckout()" class="w-full py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-sm transition">
+          Fermer la fenêtre
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Notification Toast -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden bg-emerald-500 text-night-950 font-bold text-xs sm:text-sm px-4 py-3 rounded-xl shadow-2xl">
+    ✓ Prompt copié dans le presse-papiers !
+  </div>
+
+  <script>
+    // Données réelles des prompts extraits du guide par niche
+    const promptsData = {
+      fruits: {
+        title: "Fruits Story : Mangue & La Caisse du Marché",
+        imgPrompt: "Image cinématographique verticale 9:16. Une mangue jaune-orangé anthropomorphe avec de grands yeux bruns expressifs et un petit foulard vert noué sur la tête, expression furieuse devant une caisse en bois ouverte dans un marché coloré de fruits. Lumière naturelle chaude, style animation 3D stylisée, personnage entièrement visible, aucun texte, aucun filigrane.",
+        flowPrompt: 'Use the provided reference image to preserve the exact character design. Cinematic 3D stylized animation, vertical 9:16. Same colorful fruit market background. Mangue points towards the open wooden crate with an angry expression. Camera: slow push-in medium close-up. Dialogue in French: "Qui a pris les pièces de la caisse ?". Natural French lip movement, no subtitles, keep character appearance unchanged.'
+      },
+      animaux: {
+        title: "Histoires Animalières : Le Lion, le Singe & la Savane",
+        imgPrompt: "Un lion majestueux, style 3D cinématographique, dans la savane africaine en lumière dorée de fin de journée, regard furieux, face à un petit singe inquiet près d'un acacia, composition claire, format vertical 9:16, détails soignés, sans texte, sans logo.",
+        flowPrompt: 'Use the provided reference image to preserve the exact character design. Cinematic 3D stylized animation, vertical 9:16. Same golden savannah background. The lion roars angrily while looking at the worried monkey. Camera: medium shot with subtle handheld tension. Dialogue in French: "Rends-moi mes bananes maintenant !" Monkey replies: "Je ne les ai pas prises !". Duration 8 seconds, no subtitles.'
+      },
+      afrique: {
+        title: "Histoires Africaines : Le Commerçant et le Vieil Homme",
+        imgPrompt: "Image cinéma réaliste verticale 9:16. Dans une boutique moderne d'une ville africaine, un jeune commerçant en chemise bleu marine affiche un air arrogant face à un vieil homme calme portant un boubou traditionnel beige et un chapeau tissé. Lumière intérieure naturelle, décor cohérent, aucun texte, aucun filigrane.",
+        flowPrompt: 'Use the provided reference image to preserve the exact faces and outfits. Realistic cinema style, vertical 9:16. Same modern African shop interior. The elderly man looks calmly at the shopkeeper and asks a quiet question. Camera: steady medium close-up. Dialogue in French: "Pourquoi me parles-tu avec autant de mépris, mon fils ?". Natural French lip movement, no on-screen text.'
+      }
+    };
+
+    function selectNiche(nicheKey) {
+      const data = promptsData[nicheKey];
+      document.getElementById('sim-title').textContent = data.title;
+      document.getElementById('img-prompt-text').textContent = data.imgPrompt;
+      document.getElementById('flow-prompt-text').textContent = data.flowPrompt;
+
+      document.querySelectorAll('.niche-tab').forEach(btn => {
+        btn.className = "niche-tab px-5 py-3 rounded-2xl font-display font-bold text-sm transition bg-white/5 text-slate-300 hover:bg-white/10 border border-white/10";
+      });
+      const activeBtn = document.getElementById('tab-' + nicheKey);
+      activeBtn.className = "niche-tab px-5 py-3 rounded-2xl font-display font-bold text-sm transition bg-gold-400 text-night-950 shadow-lg";
+    }
+
+    function copyPrompt(elementId, buttonEl) {
+      const text = document.getElementById(elementId).textContent.trim();
+      const tempArea = document.createElement('textarea');
+      tempArea.value = text;
+      document.body.appendChild(tempArea);
+      tempArea.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempArea);
+
+      const originalText = buttonEl.textContent;
+      buttonEl.textContent = "Copié ✓";
+      setTimeout(() => { buttonEl.textContent = originalText; }, 1800);
+
+      const toast = document.getElementById('toast');
+      toast.classList.remove('hidden');
+      setTimeout(() => { toast.classList.add('hidden'); }, 2200);
+    }
+
+    // Gestion de la devise (FCFA / EUR)
+    let currentCurrency = 'FCFA';
+    function setCurrency(curr) {
+      currentCurrency = curr;
+      const oldPriceEl = document.getElementById('old-price');
+      const currentPriceEl = document.getElementById('current-price');
+      const modalPriceEl = document.getElementById('modal-price');
+      const modalBtnPriceEl = document.getElementById('modal-btn-price');
+      const confirmAmountEl = document.getElementById('confirm-amount');
+      const checkoutCtaBtn = document.querySelector('button[onclick="openCheckout()"]');
+      const btnFcfa = document.getElementById('btn-fcfa');
+      const btnEur = document.getElementById('btn-eur');
+
+      if (curr === 'FCFA') {
+        oldPriceEl.textContent = '30 000 FCFA';
+        currentPriceEl.textContent = '15 000 FCFA';
+        modalPriceEl.textContent = '15 000 FCFA';
+        if (modalBtnPriceEl) modalBtnPriceEl.textContent = '15 000 FCFA';
+        if (confirmAmountEl) confirmAmountEl.textContent = '15 000 FCFA';
+        if (checkoutCtaBtn) checkoutCtaBtn.textContent = 'Acheter (15 000 FCFA) →';
+        btnFcfa.className = 'px-4 py-1.5 rounded-lg text-xs font-bold bg-gold-400 text-night-950 transition';
+        btnEur.className = 'px-4 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition';
+      } else {
+        oldPriceEl.textContent = '45 €';
+        currentPriceEl.textContent = '23 €';
+        modalPriceEl.textContent = '23 €';
+        if (modalBtnPriceEl) modalBtnPriceEl.textContent = '23 €';
+        if (confirmAmountEl) confirmAmountEl.textContent = '23 €';
+        if (checkoutCtaBtn) checkoutCtaBtn.textContent = 'Acheter (23 €) →';
+        btnEur.className = 'px-4 py-1.5 rounded-lg text-xs font-bold bg-gold-400 text-night-950 transition';
+        btnFcfa.className = 'px-4 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition';
+      }
+    }
+
+    // FAQ accordéon
+    function toggleFaq(index) {
+      const contents = document.querySelectorAll('.faq-content');
+      const icons = document.querySelectorAll('.faq-icon');
+      const isHidden = contents[index].classList.contains('hidden');
+
+      contents.forEach((el, i) => {
+        el.classList.add('hidden');
+        icons[i].textContent = '+';
+      });
+
+      if (isHidden) {
+        contents[index].classList.remove('hidden');
+        icons[index].textContent = '−';
+      }
+    }
+
+    // Modal de commande
+    function openCheckout() {
+      const modal = document.getElementById('checkout-modal');
+      document.getElementById('checkout-form-step').classList.remove('hidden');
+      document.getElementById('checkout-success-step').classList.add('hidden');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeCheckout() {
+      const modal = document.getElementById('checkout-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function processOrder(e) {
+      e.preventDefault();
+      const name = document.getElementById('buyer-name').value.trim();
+      const phone = document.getElementById('buyer-phone').value.trim();
+      const method = document.querySelector('input[name="payment"]:checked').value;
+
+      document.getElementById('confirm-name').textContent = name;
+      document.getElementById('confirm-phone').textContent = phone;
+      document.getElementById('confirm-method').textContent = method;
+
+      document.getElementById('checkout-form-step').classList.add('hidden');
+      document.getElementById('checkout-success-step').classList.remove('hidden');
+    }
+  </script>
+</body>
+</html>
